@@ -1,0 +1,4 @@
+interface:
+  display_name: "Idea Sparks"
+  short_description: "Grounded next-step ideas for real projects"
+  default_prompt: "Use $idea-sparks to propose concrete, prioritized next-step ideas grounded in this project's real assets and constraints."
